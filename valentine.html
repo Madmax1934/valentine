@@ -93,9 +93,9 @@ canvas {
     <h2 id="typewriter"></h2>
     <button id="yesBtn">Yes 😍</button>
     <button id="noBtn">No 🙈</button>
-    <div class="success" id="successMsg">
-        Yaaay Raji ❤️ You are my forever Valentine! 💖✨
-    </div>
+    <div id="yesGif" style="display:none; margin-top:20px;">
+    <img src="https://media.giphy.com/media/111ebonMs90YLu/giphy.gif" width="250">
+</div>
 </div>
 
 <canvas id="fireworks"></canvas>
@@ -124,7 +124,7 @@ noBtn.addEventListener("mouseover", () => {
 
 /* Yes Button Action */
 document.getElementById("yesBtn").addEventListener("click", () => {
-    document.getElementById("successMsg").style.display = "block";
+    document.getElementById("yesGif").style.display = "block";
     noBtn.style.display = "none";
     document.getElementById("yesBtn").style.display = "none";
     startFireworks();
